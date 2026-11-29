@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T04:09:11.425410+00:00",
-  "total": 6,
+  "updated_at": "2026-11-29T18:21:11.325015+00:00",
+  "total": 5,
   "errors": {},
   "discounts": [
     {
@@ -64,20 +64,6 @@
       "title": "【票券館】天天搶紅包-1點換購5%回饋券",
       "platform": "Hami Point",
       "discount_amount": "【票券館】天天搶紅包-1點換購5%回饋券",
-      "discount_value_pct": "5",
-      "points_multiplier": null,
-      "deadline": null,
-      "category": "娛樂",
-      "conditions": [],
-      "url": "https://hamipoint.cht.com.tw/promotion",
-      "urgency_days": null,
-      "value_score": "5"
-    },
-    {
-      "id": "899309bd3f68",
-      "title": "【票券館】11/27-11/29 黑五瘋加碼-全站刷中華電信聯名卡累積滿1000送50點，滿2000送最高150點，再享5%回饋",
-      "platform": "Hami Point",
-      "discount_amount": "【票券館】11/27-11/29 黑五瘋加碼-全站刷中華電信聯名卡累積滿1000送50點，滿2000送最高150點，再享5%回饋",
       "discount_value_pct": "5",
       "points_multiplier": null,
       "deadline": null,
