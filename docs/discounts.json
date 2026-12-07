@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T04:50:06.425695+00:00",
-  "total": 4,
+  "updated_at": "2026-12-07T23:25:56.594138+00:00",
+  "total": 5,
   "errors": {},
   "discounts": [
     {
@@ -58,6 +58,20 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "8"
+    },
+    {
+      "id": "4532de215649",
+      "title": "【票券館】12/8-12/10 Uber通用券-刷卡累積滿1200送60點(刷中華電信聯名卡再享5%回饋)",
+      "platform": "Hami Point",
+      "discount_amount": "【票券館】12/8-12/10 Uber通用券-刷卡累積滿1200送60點(刷中華電信聯名卡再享5%回饋)",
+      "discount_value_pct": "5",
+      "points_multiplier": null,
+      "deadline": null,
+      "category": "交通",
+      "conditions": [],
+      "url": "https://hamipoint.cht.com.tw/promotion",
+      "urgency_days": null,
+      "value_score": "5"
     }
   ]
 }
