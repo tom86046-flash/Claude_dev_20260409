@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T02:57:00.878116+00:00",
-  "total": 5,
+  "updated_at": "2026-12-13T01:38:05.002874+00:00",
+  "total": 4,
   "errors": {},
   "discounts": [
     {
@@ -30,20 +30,6 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "30.0"
-    },
-    {
-      "id": "185b9a18c8b0",
-      "title": "【票券館】12/11-12/12雙12購物狂歡-全站刷中華電信聯名卡累積刷滿$1200享最高15%回饋",
-      "platform": "Hami Point",
-      "discount_amount": "【票券館】12/11-12/12雙12購物狂歡-全站刷中華電信聯名卡累積刷滿$1200享最高15%回饋",
-      "discount_value_pct": "15",
-      "points_multiplier": null,
-      "deadline": null,
-      "category": "購物",
-      "conditions": [],
-      "url": "https://hamipoint.cht.com.tw/promotion",
-      "urgency_days": null,
-      "value_score": "15"
     },
     {
       "id": "b862b633547f",
