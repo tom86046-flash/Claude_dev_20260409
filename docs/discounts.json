@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T07:09:06.512358+00:00",
-  "total": 3,
+  "updated_at": "2026-12-16T04:34:56.116987+00:00",
+  "total": 2,
   "errors": {},
   "discounts": [
     {
@@ -16,20 +16,6 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "50.0"
-    },
-    {
-      "id": "f2dcb8f1aa5e",
-      "title": "【票券館】雙12暖吃鍋，一券全包辦-商品優惠7折起",
-      "platform": "Hami Point",
-      "discount_amount": "【票券館】雙12暖吃鍋，一券全包辦-商品優惠7折起",
-      "discount_value_pct": "30.0",
-      "points_multiplier": null,
-      "deadline": null,
-      "category": "娛樂",
-      "conditions": [],
-      "url": "https://hamipoint.cht.com.tw/promotion",
-      "urgency_days": null,
-      "value_score": "30.0"
     },
     {
       "id": "220fc8c6bc2c",
