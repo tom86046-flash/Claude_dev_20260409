@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T03:40:52.654176+00:00",
-  "total": 2,
+  "updated_at": "2026-12-17T16:07:53.257490+00:00",
+  "total": 3,
   "errors": {},
   "discounts": [
     {
@@ -30,6 +30,20 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "8"
+    },
+    {
+      "id": "21b2596cc540",
+      "title": "【票券館】12/18-12/20宜睿即享卡 一券搞定吃喝購-刷卡累積滿1200送60點(刷中華電信聯名卡再享5%回饋)",
+      "platform": "Hami Point",
+      "discount_amount": "【票券館】12/18-12/20宜睿即享卡 一券搞定吃喝購-刷卡累積滿1200送60點(刷中華電信聯名卡再享5%回饋)",
+      "discount_value_pct": "5",
+      "points_multiplier": null,
+      "deadline": null,
+      "category": "娛樂",
+      "conditions": [],
+      "url": "https://hamipoint.cht.com.tw/promotion",
+      "urgency_days": null,
+      "value_score": "5"
     }
   ]
 }
