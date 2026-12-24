@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T03:51:16.518375+00:00",
-  "total": 2,
+  "updated_at": "2026-12-24T16:54:12.073595+00:00",
+  "total": 3,
   "errors": {},
   "discounts": [
     {
@@ -16,6 +16,20 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "50.0"
+    },
+    {
+      "id": "57ec20da9b18",
+      "title": "【票券館】12/25-12/27聖誕節-全站刷中華電信聯名卡享最高10%回饋",
+      "platform": "Hami Point",
+      "discount_amount": "【票券館】12/25-12/27聖誕節-全站刷中華電信聯名卡享最高10%回饋",
+      "discount_value_pct": "10",
+      "points_multiplier": null,
+      "deadline": null,
+      "category": "娛樂",
+      "conditions": [],
+      "url": "https://hamipoint.cht.com.tw/promotion",
+      "urgency_days": null,
+      "value_score": "10"
     },
     {
       "id": "220fc8c6bc2c",
