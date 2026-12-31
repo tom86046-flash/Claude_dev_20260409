@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T04:00:24.583819+00:00",
-  "total": 2,
+  "updated_at": "2026-12-31T17:34:52.956157+00:00",
+  "total": 3,
   "errors": {},
   "discounts": [
     {
-      "id": "1e5af3266fa5",
-      "title": "【週三小確幸】2026年10~12月熱門商品🔥限量5折起(週三11:00開放)",
+      "id": "f607e3d203e8",
+      "title": "【週三小確幸】2027年1~2月熱門商品🔥限量5折起(週三11:00開放)",
       "platform": "Hami Point",
-      "discount_amount": "【週三小確幸】2026年10~12月熱門商品🔥限量5折起(週三11:00開放)",
+      "discount_amount": "【週三小確幸】2027年1~2月熱門商品🔥限量5折起(週三11:00開放)",
       "discount_value_pct": "50.0",
       "points_multiplier": null,
       "deadline": null,
@@ -16,6 +16,20 @@
       "url": "https://hamipoint.cht.com.tw/promotion",
       "urgency_days": null,
       "value_score": "50.0"
+    },
+    {
+      "id": "369b7efa60cb",
+      "title": "【票券館】星級飯店自助餐券限時搶-熱銷 8 折起",
+      "platform": "Hami Point",
+      "discount_amount": "【票券館】星級飯店自助餐券限時搶-熱銷 8 折起",
+      "discount_value_pct": "20.0",
+      "points_multiplier": null,
+      "deadline": null,
+      "category": "娛樂",
+      "conditions": [],
+      "url": "https://hamipoint.cht.com.tw/promotion",
+      "urgency_days": null,
+      "value_score": "20.0"
     },
     {
       "id": "220fc8c6bc2c",
